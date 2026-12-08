@@ -117,8 +117,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.carfax.com/vehicle-history-reports/)
 - [Support](https://support.carfax.com/home)
 - [Blog](https://www.carfax.com/press)
-- [Terms of service](https://www.carfax.com/company/terms-of-use)
-- [Privacy policy](https://www.carfax.com/company/privacy-statement)
 - [Status](https://support.carfax.com/)
 
 ## API Evangelist rating

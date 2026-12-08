@@ -88,25 +88,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Carfax Domain Security](https://apis.io/security/carfax/carfax-domain-security/)
+- [CARFAX Domain Security](https://apis.io/security/carfax/carfax-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Carfax Plans Pricing](https://apis.io/plans/carfax/carfax-plans-pricing/)
+- [CARFAX Plans Pricing](https://apis.io/plans/carfax/carfax-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Carfax Rate Limits](https://apis.io/rate-limits/carfax/carfax-rate-limits/)
+- [CARFAX Rate Limits](https://apis.io/rate-limits/carfax/carfax-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Carfax Finops](https://apis.io/finops/carfax/carfax-finops/)
+- [CARFAX Finops](https://apis.io/finops/carfax/carfax-finops/)
 
 ## Where to find this API
 
@@ -115,23 +115,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.carfax.com)
 - [Documentation](https://www.carfax.com/company/partners)
 - [Pricing](https://www.carfax.com/vehicle-history-reports/)
+- [Support](https://support.carfax.com/home)
 - [Blog](https://www.carfax.com/press)
+- [Terms of service](https://www.carfax.com/company/terms-of-use)
+- [Privacy policy](https://www.carfax.com/company/privacy-statement)
 - [Status](https://support.carfax.com/)
 
 ## API Evangelist rating
 
-**Kin Score 20.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 19.4** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 62.5 |
-| Contract quality | 24.0 |
+| Contract quality | 28.6 |
 | Contract governance | 0.0 |
-| Operational transparency | 26.3 |
+| Operational transparency | 23.8 |
 | Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 13.6** — agent-aware
+**Agent readiness 13.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -154,8 +157,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.3** — Insurance
+**Regulatory alignment 0.0** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/carfax/](https://apis.io/providers/carfax/).
 
